@@ -165,3 +165,5 @@
   - Added webpack memory cache with maxGenerations for development
   - Added onDemandEntries configuration for better memory management
   - Added Turbo configuration in next.config.mjs for faster builds
+
+- 2026-12-18 · Offline multi-timeframe research suite and cost checks in shared/cts-trend-breakout/ADAPTIVE.md. Trading defaults unchanged.
